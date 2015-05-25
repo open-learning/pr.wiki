@@ -8,4 +8,4 @@ To make it easy to write open-learning posts we've started collecting some commo
 
 ### About the Open-Learning Foundation:
 
-> To support the open-learning initiative we’re creating a non-profit foundation that will undertake the technical challenges to implement the initial implementation of the open-learning ecosystem as well as the taking on the initial financial and operational responsibilities to fund and seed this ecosystem with developers, students and teachers.
+> To support the open-learning initiative we’re creating a non-profit foundation that will undertake the technical challenges to implement the technology for the open-learning ecosystem as well as the taking on the initial financial and operational responsibilities to operate, fund and seed this ecosystem with developers, students and teachers.
